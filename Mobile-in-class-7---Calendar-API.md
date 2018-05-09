@@ -1,6 +1,7 @@
 # in class - 7
-Name: Sneha Didigam
-Class ID: 13
+
+Team Members: Sneha Didigam (Class ID:13)
+              Adarsh Mergoju (Class ID:27)
 
 Following are the screenshots of my Mobile Lab InClass Exercise 7
 
